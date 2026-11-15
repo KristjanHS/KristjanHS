@@ -7,7 +7,7 @@ In 2025 I came back to coding in a different way. Agents do most of the typing n
 The repos below show how that goes in practice. Plans, reviews and the full history are all in there.
 
 - How I work: agents write most of the code, and plans, review loops, tests and CI gates decide what ships.
-- What came out of it: software people actually install, a live web app, and new features in a large codebase I didn't write.
+- What came out of it: transcription software that people can install and use offline, a live web app for ventilation tuning, and new features in a large codebase that I didn't write (Vector robot).
 - Tools: Claude Code, Python, TypeScript and Next.js, Go, Docker, GitHub Actions.
 
 ## Featured
@@ -23,7 +23,7 @@ The repos below show how that goes in practice. Plans, reviews and the full hist
 | Project | Notes |
 |---|---|
 | [kri-local-rag](https://github.com/KristjanHS/kri-local-rag) | An earlier one. Local RAG on Weaviate and Ollama, from when I was switching between Cursor, Codex, Gemini and Continue. Has security CI. |
-| [dewpoint-ts](https://github.com/KristjanHS/dewpoint-ts) | Tells you when to ventilate, based on indoor and outdoor dewpoint. Live at [dewpoint-ts.vercel.app](https://dewpoint-ts.vercel.app). |
+| [dewpoint-ts](https://github.com/KristjanHS/dewpoint-ts) | Tells you when to turn your heat-return ventilation system on or off, based on indoor and outdoor dewpoint - for optimal indoor humidity. Live at [dewpoint-ts.vercel.app](https://dewpoint-ts.vercel.app). |
 
 ## Contact
 
