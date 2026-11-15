@@ -5,7 +5,7 @@ In 2025 I came back to coding in a different way. Agents do most of the typing n
 The repos below show how that goes in practice. Plans, and agent rules/pipelines are all in there.
 
 - How I work: agents write most of the code, and plans, review loops, tests and CI gates decide what ships.
-- What came out of it: transcription software that people can install and use offline, a live web app for ventilation tuning, and new features in a large codebase that I didn't write (Vector robot).
+- What came out of it: an offline tool that people can install, a live web app, and new features in a large codebase that I didn't write.
 - Tools: Claude Code, Python, TypeScript and Next.js, Go, Docker, GitHub Actions.
 
 ## Featured
@@ -13,7 +13,7 @@ The repos below show how that goes in practice. Plans, and agent rules/pipelines
 | Project | What it shows |
 |---|---|
 | [**claudeconf**](https://github.com/KristjanHS/claudeconf) | My Claude Code setup (rules, skills, hooks, the review loop, context budgets), packaged so others can reuse it. This is where the method lives. |
-| [**transcribe-offline**](https://github.com/KristjanHS/transcribe-offline) | Offline Estonian and English transcription for Windows. Installs through winget or scoop and never uploads anything. |
+| [**transcribe-offline**](https://github.com/KristjanHS/transcribe-offline) | Offline Estonian and English transcription for Linux (CLI) and Windows (GUI). Installs through winget or scoop and never uploads anything. |
 | [**my-vector**](https://github.com/KristjanHS/my-vector) | LLM, voice and Estonian speech features for the Anki Vector robot, built with agents inside a big Go codebase I didn't start. |
 
 ## More projects
