@@ -1,7 +1,5 @@
 ### Kristjan Sillmann
 
-I build trustworthy (by design) software with coding agents.
-
 I have an MSc in Computer Science and was a developer twenty years ago. Then I moved away from code, and today I'm an R&D team lead.
 In 2025 I came back to coding in a different way. Agents do most of the typing now - my part is deciding how their work gets checked.
 The repos below show how that goes in practice. Plans, reviews and the full history are all in there.
