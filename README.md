@@ -1,8 +1,8 @@
 ### Kristjan Sillmann
 
-I have an MSc in Computer Science and was a developer twenty years ago. Then I moved away from code, and today I'm an R&D team lead.
+I was a software engineer twenty years ago. Then I moved away from code, and today I'm an R&D team lead.
 In 2025 I came back to coding in a different way. Agents do most of the typing now - my part is deciding how their work gets checked.
-The repos below show how that goes in practice. Plans, reviews and the full history are all in there.
+The repos below show how that goes in practice. Plans, and agent rules/pipelines are all in there.
 
 - How I work: agents write most of the code, and plans, review loops, tests and CI gates decide what ships.
 - What came out of it: transcription software that people can install and use offline, a live web app for ventilation tuning, and new features in a large codebase that I didn't write (Vector robot).
