@@ -14,8 +14,8 @@ In 2025 I came back to coding in a different way. Agents do most of the typing n
 | Project | What it shows |
 |---|---|
 | [**claudeconf**](https://github.com/KristjanHS/claudeconf) | My Claude Code rules, hooks and review loop for long sessions, in pieces you can copy. |
-| [**transcribe-offline**](https://github.com/KristjanHS/transcribe-offline) | Offline Estonian and English transcription for Linux (CLI) and Windows (GUI), installed through winget or scoop. |
-| [**my-vector**](https://github.com/KristjanHS/my-vector) | Estonian and English LLM answers for the Anki Vector robot, built with agents inside a big Go codebase I didn't start. |
+| [**transcribe-offline**](https://github.com/KristjanHS/transcribe-offline) | Offline Estonian and English transcription: a Windows (GUI) app installed through winget or scoop, and a Linux (CLI). |
+| [**my-vector**](https://github.com/KristjanHS/my-vector) | Estonian and English LLM answers for the Anki Vector robot, built with agents inside wire-pod, a big Go codebase I didn't start. |
 
 ## More projects
 
