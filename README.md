@@ -1,27 +1,30 @@
 ### Kristjan Sillmann
 
+I build trustworthy software with coding agents, by design.
+
 I was a software engineer twenty years ago. Then I moved away from code, and today I'm an R&D team lead.
-In 2025 I came back to coding in a different way. Agents do most of the typing now - my part is deciding how their work gets checked.
-The repos below show how that goes in practice. Plans, and agent rules/pipelines are all in there.
+In 2025 I came back to coding in a different way. Agents do most of the typing now. My part is deciding how their work gets checked.
 
 - How I work: agents write most of the code, and plans, review loops, tests and CI gates decide what ships.
-- What came out of it: an offline tool that people can install, a live web app, and new features in a large codebase that I didn't write.
+- What came out of it: an offline tool that people can install, a live web app, and new features in a large codebase.
 - Tools: Claude Code, Python, TypeScript and Next.js, Go, Docker, GitHub Actions.
 
 ## Featured
 
 | Project | What it shows |
 |---|---|
-| [**claudeconf**](https://github.com/KristjanHS/claudeconf) | My Claude Code setup (rules, skills, hooks, the review loop, context budgets), packaged so others can reuse it. This is where the method lives. |
-| [**transcribe-offline**](https://github.com/KristjanHS/transcribe-offline) | Offline Estonian and English transcription for Linux (CLI) and Windows (GUI). Installs through winget or scoop and never uploads anything. |
-| [**my-vector**](https://github.com/KristjanHS/my-vector) | LLM, voice and Estonian speech features for the Anki Vector robot, built with agents inside a big Go codebase I didn't start. |
+| [**claudeconf**](https://github.com/KristjanHS/claudeconf) | My Claude Code rules, hooks and review loop for long sessions, in pieces you can copy. |
+| [**transcribe-offline**](https://github.com/KristjanHS/transcribe-offline) | Offline Estonian and English transcription for Linux (CLI) and Windows (GUI), installed through winget or scoop. |
+| [**my-vector**](https://github.com/KristjanHS/my-vector) | Estonian and English LLM answers for the Anki Vector robot, built with agents inside a big Go codebase I didn't start. |
 
 ## More projects
 
 | Project | Notes |
 |---|---|
-| [kri-local-rag](https://github.com/KristjanHS/kri-local-rag) | An earlier one. Local RAG on Weaviate and Ollama, from when I was switching between Cursor, Codex, Gemini and Continue. Has security CI. |
-| [dewpoint-ts](https://github.com/KristjanHS/dewpoint-ts) | Tells you when to turn your heat-return ventilation system on or off, based on indoor and outdoor dewpoint - for optimal indoor humidity. Live at [dewpoint-ts.vercel.app](https://dewpoint-ts.vercel.app). |
+| [kri-local-rag](https://github.com/KristjanHS/kri-local-rag) | Offline questions over your local PDFs with Ollama and Weaviate, from before I settled on one coding agent. |
+| [stt-faster](https://github.com/KristjanHS/stt-faster) | Offline Estonian and English speech-to-text with speaker labels, and the predecessor of transcribe-offline. |
+| [dewpoint-ts](https://github.com/KristjanHS/dewpoint-ts) | Compares indoor and outdoor dew points to tell you when to turn your heat-return ventilation on or off, with a [live demo](https://dewpoint-ts.vercel.app). |
+| [budget-planner](https://github.com/KristjanHS/budget-planner) | Generates an Excel workbook that plans staff time and spend for a grant project. |
 
 ## Contact
 
