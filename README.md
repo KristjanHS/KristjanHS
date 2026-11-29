@@ -5,7 +5,7 @@ I build trustworthy software with coding agents, by design.
 I was a software engineer twenty years ago. Then I moved away from code, and today I'm an R&D team lead.
 In 2025 I came back to coding in a different way. Agents do most of the typing now. My part is deciding how their work gets checked.
 
-- How I work: agents write most of the code, and plans, review loops, tests and CI gates decide what ships.
+- How I work: agents write most of the code. My plans, automatic review loops, tests and CI gates decide what ships.
 - What came out of it: an offline tool that people can install, a live web app, and new features in a large codebase.
 - Tools: Claude Code, Python, TypeScript and Next.js, Go, Docker, GitHub Actions.
 
