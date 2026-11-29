@@ -14,6 +14,7 @@ In 2025 I came back to coding in a different way. Agents do most of the typing n
 | Project | What it shows |
 |---|---|
 | [**claudeconf**](https://github.com/KristjanHS/claudeconf) | My Claude Code rules, hooks and review loop for long sessions, in pieces you can copy. |
+| [**crash-dash**](https://github.com/KristjanHS/crash-dash) | A daily check of market-stress indicators that sends one phone notification about which risk level to hold. It runs in production with a [live app](https://crash-dash-pearl.vercel.app). It only notifies and never trades. |
 | [**transcribe-offline**](https://github.com/KristjanHS/transcribe-offline) | Offline Estonian and English transcription: a Windows (GUI) app installed through winget or scoop, and a Linux (CLI). |
 | [**my-vector**](https://github.com/KristjanHS/my-vector) | Estonian and English LLM answers for the Anki Vector robot, built with agents inside wire-pod, a big Go codebase I didn't start. |
 
@@ -25,6 +26,7 @@ In 2025 I came back to coding in a different way. Agents do most of the typing n
 | [stt-faster](https://github.com/KristjanHS/stt-faster) | Offline Estonian and English speech-to-text with speaker labels, and the predecessor of transcribe-offline. |
 | [dewpoint-ts](https://github.com/KristjanHS/dewpoint-ts) | Compares indoor and outdoor dew points to tell you when to turn your heat-return ventilation on or off, with a [live demo](https://dewpoint-ts.vercel.app). |
 | [budget-planner](https://github.com/KristjanHS/budget-planner) | Generates an Excel workbook that plans staff time and spend for a grant project. |
+| [sweethome3d-tools](https://github.com/KristjanHS/sweethome3d-tools) | Turns scanned floor plans into Sweet Home 3D models and keeps the edits in git. |
 
 ## Contact
 
