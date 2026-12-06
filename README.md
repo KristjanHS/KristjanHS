@@ -31,4 +31,4 @@ In 2025 I came back to coding in a different way. Agents do most of the typing n
 
 ## Contact
 
-[LinkedIn](https://www.linkedin.com/in/kristjans/) · kristjan.h.s@gmail.com
+kristjan.h.s@gmail.com
