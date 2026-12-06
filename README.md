@@ -27,6 +27,7 @@ In 2025 I came back to coding in a different way. Agents do most of the typing n
 | [dewpoint-ts](https://github.com/KristjanHS/dewpoint-ts) | Compares indoor and outdoor dew points to tell you when to turn your heat-return ventilation on or off, with a [live demo](https://dewpoint-ts.vercel.app). |
 | [budget-planner](https://github.com/KristjanHS/budget-planner) | Generates an Excel workbook that plans staff time and spend for a grant project. |
 | [sweethome3d-tools](https://github.com/KristjanHS/sweethome3d-tools) | Turns scanned floor plans into Sweet Home 3D models and keeps the edits in git. |
+| [slide-pipeline](https://github.com/KristjanHS/slide-pipeline) | Builds PowerPoint decks from a directory of Markdown and JSON content. |
 
 ## Contact
 
