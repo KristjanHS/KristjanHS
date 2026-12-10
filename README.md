@@ -22,7 +22,7 @@ In 2025 I came back to coding in a different way. Agents do most of the typing n
 
 | Project | Notes |
 |---|---|
-| [kri-local-rag](https://github.com/KristjanHS/kri-local-rag) | Offline questions over your local PDFs with Ollama and Weaviate, from before I settled on one coding agent. |
+| [kri-local-rag](https://github.com/KristjanHS/kri-local-rag) | Questions over your local PDFs with Ollama and Weaviate, offline after the first model download, from before I settled on one coding agent. |
 | [stt-faster](https://github.com/KristjanHS/stt-faster) | Offline Estonian and English speech-to-text with speaker labels, and the predecessor of transcribe-offline. |
 | [dewpoint-ts](https://github.com/KristjanHS/dewpoint-ts) | Compares indoor and outdoor dew points to tell you when to turn your heat-recovery ventilation on or off, with a [live demo](https://dewpoint-ts.vercel.app). |
 | [budget-planner](https://github.com/KristjanHS/budget-planner) | Generates an Excel workbook that plans staff time and spend for a grant project. |
