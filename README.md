@@ -29,6 +29,15 @@ In 2025 I came back to coding in a different way. Agents do most of the typing n
 | [sweethome3d-tools](https://github.com/KristjanHS/sweethome3d-tools) | Turns scanned floor plans into Sweet Home 3D models and keeps the edits in git. |
 | [slide-pipeline](https://github.com/KristjanHS/slide-pipeline) | Builds PowerPoint decks from a directory of Markdown and JSON content. |
 
+## For engineering teams
+
+If your team is adopting coding agents, the part worth copying is the checking, not the prompting.
+[How the system fits together](https://github.com/KristjanHS/claudeconf/blob/main/docs/system.md) shows the rules, hooks, gates and review loop I run, and what each one costs.
+
+## Talks and workshops
+
+I give talks and workshops on working with coding agents and keeping their output trustworthy, including a lecture at TalTech.
+
 ## Contact
 
 kristjan.h.s@gmail.com
