@@ -32,7 +32,7 @@ In 2025 I came back to coding in a different way. Agents do most of the typing n
 ## For engineering teams
 
 If your team is adopting coding agents, the part worth copying is the checking, not the prompting.
-[How the system fits together](https://github.com/KristjanHS/claudeconf/blob/main/docs/system.md) shows the rules, hooks, gates and review loop I run, and what each one costs.
+[A safe, repeatable way to deliver with coding agents](https://github.com/KristjanHS/claudeconf/blob/main/docs/delivery-process.md) walks through the loop I run, what each guardrail catches and what a team would copy first.
 
 ## Contact
 
