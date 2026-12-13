@@ -34,6 +34,8 @@ In 2025 I came back to coding in a different way. Agents do most of the typing n
 If your team is adopting coding agents, the part worth copying is the checking, not the prompting.
 [A safe, repeatable way to deliver with coding agents](https://github.com/KristjanHS/claudeconf/blob/main/docs/delivery-process.md) walks through the loop I run, what each guardrail catches and what a team would copy first.
 
+More short write-ups, with numbers: [Notes](https://kristjanhs.github.io/notes/)
+
 ## Contact
 
 kristjan.h.s@gmail.com
