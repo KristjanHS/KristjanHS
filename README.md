@@ -2,6 +2,12 @@
 
 I build software with coding agents, and I design the checks that decide what ships.
 
+**Start here:** [A safe, repeatable way to deliver with coding agents](https://kristjanhs.github.io/notes/delivery-process/), the loop I run and what each guardrail catches.
+
+<a href="https://kristjanhs.github.io/talks/agentic-delivery-meetup/"><img src="https://raw.githubusercontent.com/KristjanHS/talks/main/agentic-delivery-meetup/slides/slide-01.png" alt="Title slide: Agents do the typing; I decide how it is checked" width="400"></a>
+
+**▶ Talk:** [If I don't read the code my agents write, what makes it trustworthy?](https://kristjanhs.github.io/talks/agentic-delivery-meetup/) (22 slides)
+
 I was a software engineer twenty years ago. Then I moved away from code, and today I'm an R&D team lead.
 In 2025 I came back to coding in a different way. Agents do most of the typing now. My part is deciding how their work gets checked.
 
@@ -32,7 +38,7 @@ In 2025 I came back to coding in a different way. Agents do most of the typing n
 ## For engineering teams
 
 If your team is adopting coding agents, the part worth copying is the checking, not the prompting.
-[A safe, repeatable way to deliver with coding agents](https://github.com/KristjanHS/claudeconf/blob/main/docs/delivery-process.md) walks through the loop I run, what each guardrail catches and what a team would copy first.
+[A safe, repeatable way to deliver with coding agents](https://kristjanhs.github.io/notes/delivery-process/) walks through the loop I run, what each guardrail catches and what a team would copy first.
 
 More short write-ups, with numbers: [Notes](https://kristjanhs.github.io/notes/)
 
