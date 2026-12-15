@@ -2,7 +2,9 @@
 
 I build software with coding agents, and I design the checks that decide what ships.
 
-**Start here:** [A safe, repeatable way to deliver with coding agents](https://kristjanhs.github.io/notes/delivery-process/), the loop I run and what each guardrail catches.
+**Start here:** [A safe, repeatable way to deliver with coding agents](https://kristjanhs.github.io/notes/delivery-process/), the loop I run, what each guardrail catches and what to copy first. If your team is adopting coding agents, the part worth copying is the checking, not the prompting.
+
+More short write-ups, with numbers: [Notes](https://kristjanhs.github.io/notes/)
 
 <a href="https://kristjanhs.github.io/talks/agentic-delivery-meetup/"><img src="https://raw.githubusercontent.com/KristjanHS/talks/main/agentic-delivery-meetup/slides/slide-01.png" alt="Title slide: Agents do the typing; I decide how it is checked" width="400"></a>
 
@@ -34,13 +36,6 @@ In 2025 I came back to coding in a different way. Agents do most of the typing n
 | [budget-planner](https://github.com/KristjanHS/budget-planner) | Generates an Excel workbook that plans staff time and spend for a grant project. |
 | [sweethome3d-tools](https://github.com/KristjanHS/sweethome3d-tools) | Turns scanned floor plans into Sweet Home 3D models and keeps the edits in git. |
 | [slide-pipeline](https://github.com/KristjanHS/slide-pipeline) | Builds PowerPoint decks from a directory of Markdown and JSON content. |
-
-## For engineering teams
-
-If your team is adopting coding agents, the part worth copying is the checking, not the prompting.
-[A safe, repeatable way to deliver with coding agents](https://kristjanhs.github.io/notes/delivery-process/) walks through the loop I run, what each guardrail catches and what to copy first.
-
-More short write-ups, with numbers: [Notes](https://kristjanhs.github.io/notes/)
 
 ## Contact
 
