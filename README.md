@@ -4,9 +4,9 @@ I build software with coding agents, and I design the checks that decide what sh
 
 **Start here:** [A safe, repeatable way to deliver with coding agents](https://kristjanhs.github.io/notes/delivery-process/), the loop I run, what each guardrail catches and what to copy first. If your team is adopting coding agents, the part worth copying is the checking, not the prompting. It is one developer's practice, not a team rollout.
 
-<a href="https://kristjanhs.github.io/talks/agentic-delivery-meetup/#slide-5"><img src="https://raw.githubusercontent.com/KristjanHS/talks/main/agentic-delivery-meetup/slides/slide-05.png" alt="Slide: Which rung are you on? Six rungs from asking to governing, each named after what you hand the agent" width="600"></a>
+<a href="https://kristjanhs.github.io/talks/agentic-delivery-meetup/#slide-5"><img src="https://raw.githubusercontent.com/KristjanHS/talks/main/agentic-delivery-meetup/slides/slide-05.png" alt="Slide: Which rung are you on? Six rungs from asking to governing, each named after what you hand the agent" width="400"></a> <a href="https://crash-dash-pearl.vercel.app/overview"><img src="img/crash-dash-overview.png" alt="Screenshot of the crash-dash live app: the danger score, the regime and the indicator families, each marked calm, elevated or no feed" width="400"></a>
 
-Which rung are you on? Each rung of working with coding agents is named after what you hand the agent, from a question up to a whole process, and each one needs a different check.
+Left: which rung are you on? Each rung of working with coding agents is named after what you hand the agent, from a question up to a whole process, and each one needs a different check. Right: the [crash-dash live app](https://crash-dash-pearl.vercel.app/overview), built that way.
 
 **▶ Talk:** [If I don't read the code my agents write, what makes it trustworthy?](https://kristjanhs.github.io/talks/agentic-delivery-meetup/) (22 slides)
 
