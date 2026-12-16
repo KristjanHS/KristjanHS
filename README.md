@@ -8,11 +8,10 @@ In 2025 I came back to coding in a different way. Agents do most of the typing n
 <a href="https://kristjanhs.github.io/talks/agentic-delivery-meetup/#slide-5"><img src="img/rungs.png" alt="Six rungs from asking to governing, each named after what you hand the agent: a question, a snippet, a task, a plan, a policy, a process"></a>
 
 Which rung are you on? Each rung of working with coding agents is named after what you hand the agent, from a question up to a whole process, and each one needs a different check.
-- What came out of coding this way: an offline tool that people can install, a live web app, and new features in a large codebase.
 
 <a href="https://crash-dash-pearl.vercel.app/overview"><img src="img/danger-ledger.gif" alt="The crash-dash danger ledger cycling through illustrative states: one row per sleeve, re-sorting by its own danger score as the signal cells change, with the held position stepping from Semis to safer legs (Value, then Staples) and its reasoning expanded beneath it"></a>
 
-The danger ledger of the [crash-dash live app](https://crash-dash-pearl.vercel.app/overview), built that way: one row per sleeve, re-sorted by danger as the signals change, and the position it would hold with its reasoning.
+[crash-dash live app](https://crash-dash-pearl.vercel.app/overview), built that way: an app for crash threat of ETF indexes, re-sorted as the signals change, and the ETF position it would hold.
 
 **Start here:** [A safe, repeatable way to deliver with coding agents](https://kristjanhs.github.io/notes/delivery-process/), the loop I run, what each guardrail catches and what to copy first. If your team is adopting coding agents, the part worth copying is the checking, not the prompting. It is one developer's practice, not a team rollout.
 
@@ -20,6 +19,7 @@ The danger ledger of the [crash-dash live app](https://crash-dash-pearl.vercel.a
 
 ## Featured
 
+What came out of coding this way: an offline tool that people can install, a live web app, and new features in a large codebase. 
 | Project | What it shows |
 |---|---|
 | [**claudeconf**](https://github.com/KristjanHS/claudeconf) | My Claude Code rules, hooks and review loop, in pieces you can copy. |
