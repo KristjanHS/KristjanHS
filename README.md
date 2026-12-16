@@ -13,9 +13,8 @@ Which rung are you on? Each rung of working with coding agents is named after wh
 
 [crash-dash live app](https://crash-dash-pearl.vercel.app/overview), built that way: showing crash threat of ETF indexes, re-sorted as the signals change, and the ETF position it would hold.
 
-
-**For my coding agent based delivery - Start here:** [A safe, repeatable way to deliver with coding agents](https://kristjanhs.github.io/notes/delivery-process/), the loop I run, what each guardrail catches and what to copy first. If your team is adopting coding agents, the part worth copying is the checking, not the prompting. It is one developer's practice, not a team rollout.
-- One measured result: on a 183-line change with two planted bugs, Claude Code's bundled multi-agent review and a single reviewer agent found the same one, and the bundle used 14× the tokens (459k vs 33k). So I run my owne custome reviewer (see also: [what else didn't work](https://kristjanhs.github.io/notes/what-didnt-work/)).
+**For my delivery setup, Start here:** [A safe, repeatable way to deliver with coding agents](https://kristjanhs.github.io/notes/delivery-process/), the loop I run, what each guardrail catches and what to copy first. If your team is adopting coding agents, the part worth copying is the checking, not the prompting. It is one developer's practice, not a team rollout.
+- One measured result: on a 183-line change with two planted bugs, Claude Code's bundled multi-agent review and a single reviewer agent found the same one, and the bundle used 14× the tokens (459k vs 33k). So keep using my single reviewer skill (see also: [what else didn't work](https://kristjanhs.github.io/notes/what-didnt-work/)).
 
 ## Featured
 
