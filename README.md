@@ -11,7 +11,7 @@ Which rung are you on? Each rung of working with coding agents is named after wh
 
 <a href="https://crash-dash-pearl.vercel.app/overview"><img src="img/danger-ledger.gif" alt="The crash-dash danger ledger cycling through illustrative states: one row per sleeve, re-sorting by its own danger score as the signal cells change, with the held position stepping from Semis to safer legs (Value, then Staples) and its reasoning expanded beneath it"></a>
 
-[crash-dash live app](https://crash-dash-pearl.vercel.app/overview), built that way: an app for crash threat of ETF indexes, re-sorted as the signals change, and the ETF position it would hold.
+[crash-dash live app](https://crash-dash-pearl.vercel.app/overview), built that way: showing crash threat of ETF indexes, re-sorted as the signals change, and the ETF position it would hold.
 
 **Start here:** [A safe, repeatable way to deliver with coding agents](https://kristjanhs.github.io/notes/delivery-process/), the loop I run, what each guardrail catches and what to copy first. If your team is adopting coding agents, the part worth copying is the checking, not the prompting. It is one developer's practice, not a team rollout.
 
